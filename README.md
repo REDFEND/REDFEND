@@ -10,10 +10,11 @@ Independent portfolio of practical small-business automations, Python reporting 
 
 | LeadDesk · Workflow automation | Excel Reporting · Data automation |
 | :--- | :--- |
-| [![LeadDesk review dashboard](https://raw.githubusercontent.com/REDFEND/synvif-leaddesk/main/evidence/desktop.png)](https://github.com/REDFEND/synvif-leaddesk) | [![Excel reporting results](https://raw.githubusercontent.com/REDFEND/synvif-excel-reporting/main/evidence/DEMO.png)](https://github.com/REDFEND/synvif-excel-reporting) |
+| [![LeadDesk review dashboard](https://raw.githubusercontent.com/REDFEND/synvif-leaddesk/main/evidence/desktop.png)](https://redfend.github.io/synvif-leaddesk/dashboard/) | [![Excel reporting results](https://raw.githubusercontent.com/REDFEND/synvif-excel-reporting/main/evidence/DEMO.png)](https://github.com/REDFEND/synvif-excel-reporting) |
 | Validate incoming leads, remove duplicates, prioritize requests and prepare replies for human approval. | Turn two SQLite databases into an auditable Excel dashboard with safe refreshes and native charts. |
 | **8/8 n8n nodes** executed · 14 logic checks · 35 browser checks. | **18/18 tests** passed · 8 worksheets · 3 native Excel charts. |
-| [Source and setup](https://github.com/REDFEND/synvif-leaddesk) · [Execution proof](https://github.com/REDFEND/synvif-leaddesk/blob/main/evidence/n8n-execution-proof.json) | [Source and setup](https://github.com/REDFEND/synvif-excel-reporting) · [Example workbook](https://github.com/REDFEND/synvif-excel-reporting/blob/main/evidence/refreshed.xlsx) · [Test run](https://github.com/REDFEND/synvif-excel-reporting/blob/main/evidence/test-run.json) |
+| **[Try live dashboard](https://redfend.github.io/synvif-leaddesk/dashboard/)** (sample data, no messages sent) | **[View example workbook](https://github.com/REDFEND/synvif-excel-reporting/blob/main/evidence/refreshed.xlsx)** |
+| [Source and setup](https://github.com/REDFEND/synvif-leaddesk) · [Execution proof](https://github.com/REDFEND/synvif-leaddesk/blob/main/evidence/n8n-execution-proof.json) | [Source and setup](https://github.com/REDFEND/synvif-excel-reporting) · [Test run](https://github.com/REDFEND/synvif-excel-reporting/blob/main/evidence/test-run.json) |
 
 ## Delivery approach
 
